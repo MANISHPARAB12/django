@@ -1,0 +1,26 @@
+{% extends 'Base.html' %}
+
+{% block title %}Teachers{% endblock %}
+
+{% block content %}
+    <h2>Teacher List</h2>
+
+    {% if teachers %}
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>#</th>
+                <th>Teacher Name</th>
+                <th>Course</th>
+            </tr>
+            {% for teacher in teachers %}
+            <tr>
+                <td>{{ forloop.counter }}</td>
+                <td>{{ teacher.name|title }}</td>
+                <td>{{ teacher.course }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    {% else %}
+        <p>No teachers available.</p>
+    {% endif %}
+{% endblock %}

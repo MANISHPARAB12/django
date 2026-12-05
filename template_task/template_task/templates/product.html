@@ -1,0 +1,20 @@
+{%load static%}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <link rel="stylesheet" href="{% static 'css/index.css'%}">
+</head>
+<body>
+    <div class="container">
+        {%for items in products%}
+        <div class="card">
+            <p>Name: {{items.name}}</p>
+            <p>Price: {{items.price}}</p>
+            <p>Category: {{items.category}}</p>
+        </div>
+        {%endfor%}
+    </div>
+</body>
+</html>

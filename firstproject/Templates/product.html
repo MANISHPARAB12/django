@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display:grid;
+            grid-template-columns: repeat(5, 1fr);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        {%for items in products%}
+        <div class="card">
+            <h1>{{items.name}}</h1>
+            <h2>{{items.price}}</h2>
+            <h3>{{items.category}}</h3>
+            <h4>{{items.availability}}</h4>
+        </div>
+        {%endfor%}
+    </div>
+</body>
+</html>

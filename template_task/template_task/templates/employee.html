@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Directory</title>
+</head>
+<body>
+
+    <h1>Employee Directory</h1>
+
+    {% for dept, emp_list in departments.items %}
+
+        <h2>{{ dept }} Department</h2>
+
+        <table border="1" cellpadding="10">
+
+            <tr>
+                <th>Name</th>
+                <th>Post</th>
+                <th>Salary</th>
+                <th>Email</th>
+            </tr>
+
+            {% for emp in emp_list %}
+
+                <tr>
+                    <td>{{ emp.name }}</td>
+                    <td>{{ emp.post }}</td>
+                    <td>{{ emp.salary }}</td>
+                    <td>{{ emp.email }}</td>
+                </tr>
+
+            {% endfor %}
+
+        </table>
+
+        <br>
+
+    {% endfor %}
+
+</body>
+</html>

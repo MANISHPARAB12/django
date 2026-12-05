@@ -1,0 +1,21 @@
+{% extends 'Base.html' %}
+{% comment %} {% load static%} {% endcomment %}
+
+{% comment %} <link rel="stylesheet" href="{% static 'css/style.css' %}"> {% endcomment %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+    <h2>Dashboard</h2>
+
+    <table border="1" cellpadding="12">
+        <tr>
+            <th>Total Students</th>
+            <th>Total Teachers</th>
+        </tr>
+        <tr>
+            <td align="center"><strong>{{ students|length }}</strong></td>
+            <td align="center"><strong>{{ teachers|length }}</strong></td>
+        </tr>
+    </table>
+{% endblock %}

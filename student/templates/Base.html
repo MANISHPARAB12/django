@@ -1,0 +1,31 @@
+{%load static%}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}School Management{% endblock %}</title>
+    <link rel="stylesheet" href="{%static 'css/style.css'%}">
+</head>
+<body>
+    {% comment %} <h1>School Portal</h1> {% endcomment %}
+    <nav>
+        <ul>
+            <li>
+                <a href="{% url 'dashboard' %}">Dashboard</a> 
+            </li>
+        </ul>
+        <ul>
+            <li>
+                <a href="{% url 'student' %}">Students</a> 
+            </li>
+        </ul>
+        <ul>
+            <li>
+                <a href="{% url 'teacher' %}">Teachers</a>
+            </li>
+        </ul>
+    </nav>
+    <hr>
+
+    {% block content %}{% endblock %}
+</body>
+</html>

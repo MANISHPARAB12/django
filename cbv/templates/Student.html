@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+</head>
+<body>
+    <form action="" method="post">
+        {% csrf_token %}
+        <label for="name">Name: </label>
+        <input type="text" name="name" id="name" value="{{stu.name|default:'' }}">
+        <label for="age">Age: </label>
+        <input type="number" name="age" id="age" value="{{stu.age|default:'' }}">
+        <label for="address">Address: </label>
+        <input type="text" name="address" id="address" value="{{stu.address|default:'' }}">
+        <button type="submit">
+            Submit
+        </button>
+    </form>
+</body>
+</html>

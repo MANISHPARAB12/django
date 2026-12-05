@@ -1,0 +1,46 @@
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: blue;
+}
+
+li {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    margin-top: 20px;
+}
+
+th {
+    background: #172b50;
+    color: white;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    border: 5px solid blue;
+}
+
+td {
+    padding: 20px;
+    text-align: center;
+    color: #172b50;
+    font-size: 25px;
+    font-weight: bold;
+    border: 5px solid blue;
+}
+
